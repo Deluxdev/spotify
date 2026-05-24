@@ -1,0 +1,69 @@
+[
+  {
+    "id": "p1",
+    "titulo": "This Is Matuê",
+    "descricao": "Todos os maiores hits em uma só playlist.",
+    "capaUrl": "https://picsum.photos/seed/matue/600/600",
+    "autor": "Music App",
+    "tracks": [
+      {"id": "t1", "nome": "Ícone Fashion", "artista": "Matuê, kouth", "album": "Máquina do Tempo", "duracao": 152, "capaUrl": "https://picsum.photos/seed/iconefashion/600/600"},
+      {"id": "t2", "nome": "BACKSTAGE", "artista": "Matuê, BNYX, Azul Wynter", "album": "333", "duracao": 184, "capaUrl": "https://picsum.photos/seed/backstage/600/600"},
+      {"id": "t3", "nome": "A Morte do Autotune", "artista": "Matuê", "album": "Máquina do Tempo", "duracao": 201, "capaUrl": "https://picsum.photos/seed/autotune/600/600"}
+    ]
+  },
+  {
+    "id": "p2",
+    "titulo": "Músicas Curtidas",
+    "descricao": "Suas músicas favoritas salvas em um só lugar.",
+    "capaUrl": "https://picsum.photos/seed/liked/600/600",
+    "autor": "Você",
+    "tracks": [
+      {"id": "t4", "nome": "Nada", "artista": "Mizzy Miles, Teto, MC PH", "album": "Single", "duracao": 166, "capaUrl": "https://picsum.photos/seed/nada/600/600"},
+      {"id": "t5", "nome": "Noite Fria", "artista": "Artista Demo", "album": "Hits Urbanos", "duracao": 190, "capaUrl": "https://picsum.photos/seed/noitefria/600/600"}
+    ]
+  },
+  {
+    "id": "p3",
+    "titulo": "Só Moda Bruta",
+    "descricao": "Uma seleção sertaneja para ouvir sem parar.",
+    "capaUrl": "https://picsum.photos/seed/modabruta/600/600",
+    "autor": "Music App",
+    "tracks": [
+      {"id": "t6", "nome": "Estrada de Terra", "artista": "Dupla Demo", "album": "Interior", "duracao": 210, "capaUrl": "https://picsum.photos/seed/estrada/600/600"},
+      {"id": "t7", "nome": "Chapéu e Viola", "artista": "Cantor Demo", "album": "Raiz", "duracao": 178, "capaUrl": "https://picsum.photos/seed/viola/600/600"}
+    ]
+  },
+  {
+    "id": "p4",
+    "titulo": "Copa do Mundo Vibes",
+    "descricao": "Músicas para clima de torcida e comemoração.",
+    "capaUrl": "https://picsum.photos/seed/copa/600/600",
+    "autor": "Music App",
+    "tracks": [
+      {"id": "t8", "nome": "Gol de Placa", "artista": "Torcida Demo", "album": "Estádio", "duracao": 160, "capaUrl": "https://picsum.photos/seed/gol/600/600"},
+      {"id": "t9", "nome": "Arquibancada", "artista": "Fanáticos Demo", "album": "Estádio", "duracao": 173, "capaUrl": "https://picsum.photos/seed/arquibancada/600/600"}
+    ]
+  },
+  {
+    "id": "p5",
+    "titulo": "Podcasts do Dia",
+    "descricao": "Episódios rápidos para acompanhar novidades.",
+    "capaUrl": "https://picsum.photos/seed/podcast/600/600",
+    "autor": "Music App",
+    "tracks": [
+      {"id": "t10", "nome": "Episódio 01 - Tecnologia", "artista": "Podcast Demo", "album": "Podcasts do Dia", "duracao": 240, "capaUrl": "https://picsum.photos/seed/episodio01/600/600"},
+      {"id": "t11", "nome": "Episódio 02 - Cultura", "artista": "Podcast Demo", "album": "Podcasts do Dia", "duracao": 260, "capaUrl": "https://picsum.photos/seed/episodio02/600/600"}
+    ]
+  },
+  {
+    "id": "p6",
+    "titulo": "Mix Urbano",
+    "descricao": "Batidas, trap, rap e sons modernos.",
+    "capaUrl": "https://picsum.photos/seed/urbano/600/600",
+    "autor": "Music App",
+    "tracks": [
+      {"id": "t12", "nome": "Cidade Alta", "artista": "MC Demo", "album": "Mix Urbano", "duracao": 195, "capaUrl": "https://picsum.photos/seed/cidadealta/600/600"},
+      {"id": "t13", "nome": "Luzes da Rua", "artista": "Rapper Demo", "album": "Mix Urbano", "duracao": 188, "capaUrl": "https://picsum.photos/seed/luzesdarua/600/600"}
+    ]
+  }
+]

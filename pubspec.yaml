@@ -1,0 +1,28 @@
+name: spotify_academico
+description: App academico inspirado em streaming musical, usando TabBar, BottomNavigationBar, SharedPreferences, HTTP e MobX.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  mobx: ^2.3.3+2
+  flutter_mobx: ^2.2.1+1
+  shared_preferences: ^2.3.2
+  cupertino_icons: ^1.0.8
+  marquee: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/mock/playlists.json
